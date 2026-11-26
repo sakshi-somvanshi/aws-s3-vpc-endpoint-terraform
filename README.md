@@ -4,7 +4,11 @@ A secure, zero-internet AWS architecture built with Terraform. An EC2 instance r
 
 ## Architecture
 
-![Architecture Diagram](images/architecture_diagram.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0ec5f743-0d0e-45ee-b3ba-a1995a903879"
+       alt="Serverless EC2 Instance Scheduler Architecture"
+       width="850">
+</p>
 
 ## What gets created
 
